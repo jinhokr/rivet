@@ -1,0 +1,112 @@
+<resources>
+
+    <string name="app_name">Rivet</string>
+    <string name="settings">설정</string>
+    <string name="close">닫기</string>
+    <string name="cancel">취소</string>
+
+    <string name="type_openai_compatible">OpenAI 호환</string>
+    <string name="type_openai">OpenAI</string>
+    <string name="type_anthropic">Anthropic</string>
+    <string name="type_gemini">Gemini</string>
+    <string name="type_openrouter">OpenRouter</string>
+    <string name="type_chatgpt_plan">ChatGPT 요금제</string>
+
+    <string name="provider_section">제공업체</string>
+    <string name="provider_add">제공업체 추가</string>
+    <string name="provider_new">새 제공업체</string>
+    <string name="provider_edit">제공업체 편집</string>
+    <string name="provider_name_label">이름</string>
+    <string name="provider_base_url_label">기본 URL</string>
+    <string name="provider_compatible_hint">사용자 지정 엔드포인트를 쓰는 OpenAI 방식 API용입니다.</string>
+    <string name="provider_compatible_base_url_hint">제공업체가 알려준 엔드포인트 URL을 입력하세요.</string>
+    <string name="provider_api_key_label">API 키</string>
+    <string name="provider_api_key_present">키가 저장되어 있습니다. 그대로 두려면 비워 두세요.</string>
+    <string name="provider_api_key_security_hint">이 기기에 암호화되어 저장되며, 이 제공업체로 보내는 요청에만 사용됩니다.</string>
+    <string name="provider_model_label">모델</string>
+    <string name="provider_model_hint">모델 ID</string>
+    <string name="provider_model_current">선택한 모델: %1$s</string>
+    <string name="provider_context_window_label">컨텍스트 창</string>
+    <string name="provider_context_window_hint">262144 (256K)</string>
+    <string name="provider_max_output_tokens_label">최대 출력 토큰</string>
+    <string name="provider_max_output_tokens_hint">제공업체 기본값 (예: 65536 또는 384K)</string>
+    <string name="provider_search_models">모델 검색</string>
+    <string name="provider_models_showing">모델 %2$d개 중 %1$d개를 표시 중입니다. 검색하면 더 볼 수 있습니다.</string>
+    <string name="provider_models_no_match">일치하는 모델이 없습니다. 위에 모델 ID를 직접 입력할 수도 있습니다.</string>
+    <string name="provider_fetch_models">모델 가져오기</string>
+    <string name="provider_test">연결 테스트</string>
+    <string name="provider_reasoning_label">추론</string>
+    <string name="reasoning_default">제공업체 기본값</string>
+    <string name="reasoning_low">낮음</string>
+    <string name="reasoning_medium">보통</string>
+    <string name="reasoning_high">높음</string>
+    <string name="reasoning_xhigh">매우 높음</string>
+    <string name="reasoning_max">최대</string>
+    <string name="reasoning_ultra">울트라</string>
+    <string name="provider_headers_label">추가 헤더</string>
+    <string name="provider_headers_hint">헤더: 값 — 한 줄에 하나씩</string>
+    <string name="provider_save">저장</string>
+    <string name="provider_delete">삭제</string>
+    <string name="provider_delete_confirm">이 제공업체를 삭제할까요? 저장된 API 키도 함께 삭제됩니다.</string>
+    <string name="provider_cancel">취소</string>
+    <string name="provider_none">설정된 제공업체가 없습니다.</string>
+    <string name="provider_none_hint">대화를 시작하려면 하나 추가하세요.</string>
+    <string name="provider_models_loaded">사용 가능한 모델 %1$d개</string>
+    <string name="provider_edit_action">편집</string>
+    <string name="provider_delete_action">삭제</string>
+    <string name="provider_hint_version">Rivet %1$s</string>
+
+    <string name="chat_send">보내기</string>
+    <string name="chat_stop">중지</string>
+    <string name="chat_error_dismiss">닫기</string>
+    <string name="model_switch">모델 변경</string>
+    <string name="new_conversation">새 대화</string>
+    <string name="manage_providers">제공업체 관리</string>
+
+    <string name="start_free">무료로 시작</string>
+    <string name="start_free_title">OpenRouter로 무료 사용하기</string>
+    <string name="start_free_body">Rivet은 OpenRouter의 무료 모델을 비용 없이 사용할 수 있습니다. 무료 OpenRouter 계정이 필요합니다(카드 등록 불필요). 1) 무료 계정을 만드세요. 2) 여기로 돌아와 키를 붙여넣으세요.</string>
+    <string name="open_openrouter">openrouter.ai 열기</string>
+    <string name="i_have_a_key">키가 있어요</string>
+
+    <string name="free_key_title">OpenRouter 키를 붙여넣으세요</string>
+    <string name="free_key_label">OpenRouter API 키</string>
+    <string name="free_key_hint">OpenRouter 계정에서 받은 키를 붙여넣으세요.</string>
+    <string name="free_key_blank">OpenRouter API 키를 입력하세요.</string>
+    <string name="free_key_save_failed">Rivet이 키를 안전하게 저장하지 못했습니다. 다시 시도하세요.</string>
+    <string name="free_provider_save_failed">Rivet이 이 제공업체를 저장하지 못했습니다. 다시 시도하세요.</string>
+    <string name="free_models_busy">OpenRouter가 지금 바쁩니다. 잠시 후 다시 시도하세요.</string>
+    <string name="free_models_unreachable">Rivet이 OpenRouter에 연결할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
+    <string name="free_models_none">OpenRouter가 지금 무료 모델을 반환하지 않았습니다. 잠시 후 다시 시도하세요.</string>
+    <string name="free_models_failed">Rivet이 OpenRouter 무료 모델을 불러오지 못했습니다. 다시 시도하세요.</string>
+
+    <string name="chatgpt_signin_expired">ChatGPT 로그인이 만료되었습니다. 다시 로그인하세요.</string>
+
+    <string name="continue_with_chatgpt">ChatGPT로 계속하기</string>
+    <string name="chatgpt_plan_intro_title">ChatGPT 요금제를 사용 중입니다</string>
+    <string name="chatgpt_plan_intro_body">Rivet은 요청에 ChatGPT 요금제 사용량을 씁니다. 사용량은 ChatGPT 설정에서 관리할 수 있습니다.</string>
+    <string name="got_it">확인</string>
+    <string name="using_chatgpt_plan">ChatGPT 요금제 사용 중</string>
+    <string name="manage_usage">사용량 관리</string>
+    <string name="sign_out">로그아웃</string>
+    <string name="chatgpt_signed_in_as">%1$s(으)로 로그인됨</string>
+    <string name="chatgpt_account_fallback">ChatGPT 계정</string>
+    <string name="chatgpt_plan_not_granted">ChatGPT 요금제 사용량이 허용되지 않았습니다. 다시 시도하거나 다른 제공업체를 사용하세요.</string>
+    <string name="chatgpt_signin_network">Rivet이 ChatGPT에 연결할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
+    <string name="chatgpt_signin_failed">ChatGPT 로그인이 완료되지 않았습니다. 다시 시도하세요.</string>
+    <string name="chatgpt_signin_timeout">ChatGPT 로그인 시간이 초과되었습니다. 다시 시도하세요.</string>
+    <string name="chatgpt_signin_server_error">ChatGPT 로그인이 완료되지 않았습니다(오류: %1$s). 다시 시도하세요.</string>
+    <string name="chatgpt_usage_limit_title">ChatGPT 요금제 한도에 도달했습니다</string>
+    <string name="chatgpt_usage_limit_body">Rivet의 ChatGPT 요금제 한도에 도달했습니다. ChatGPT 설정에서 사용량을 관리하세요.</string>
+    <string name="chatgpt_models_busy">ChatGPT가 지금 바쁩니다. 잠시 후 다시 시도하세요.</string>
+    <string name="chatgpt_models_unreachable">Rivet이 ChatGPT에 연결할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
+    <string name="chatgpt_models_none">ChatGPT가 지금 모델을 반환하지 않았습니다. 잠시 후 다시 시도하세요.</string>
+    <string name="chatgpt_models_failed">Rivet이 ChatGPT 모델을 불러오지 못했습니다. 다시 시도하세요.</string>
+
+    <string name="support_heading">Rivet 후원하기</string>
+    <string name="support_body">Rivet은 무료이며 두 명의 개인 개발팀이 만들고 있습니다. 도움이 되셨다면 다음 빌드를 후원해 주세요.</string>
+    <string name="support_coffee">커피 한 잔 사주기</string>
+    <string name="support_upi_label">UPI</string>
+    <string name="support_upi_copied">UPI ID가 복사되었습니다.</string>
+    <string name="support_no_browser">이 링크를 열 수 있는 브라우저가 없습니다.</string>
+</resources>
